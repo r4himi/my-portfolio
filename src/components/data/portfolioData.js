@@ -13,9 +13,9 @@ export const PROJECTS = [
   {
     title: "Arasta-Cosmetic and hygenic managment system",
     description:
-      "Developing a full-stack store management system using Django, React, and PostgreSQL. The system is designed to manage products, inventory, sales, and transactions, with features for tracking stock levels and generating sales reports.",
+      "Developing a full-stack store management system using Django, React, and PostgreSQL. The system is designed to manage products, inventory, sales, and transactions, with features for tracking stock levels and generating sales reports.(the link is just the demo new features added in newer version)",
     tags: ["Django", "React", "HTML", "CSS", "PostgreSQL", "Docker", ],
-    link: "https://github.com/r4himi/your-doctor-telemedicine-project",
+    link: "https://arasta-frontend-mock-deploying.vercel.app",
   },
   {
     title: "YourDoctor",
