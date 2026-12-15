@@ -11,13 +11,6 @@ export const SKILLS = [
 
 export const PROJECTS = [
   {
-    title: "Arasta-Cosmetic and hygenic managment system",
-    description:
-      "Developing a full-stack store management system using Django, React, and PostgreSQL. The system is designed to manage products, inventory, sales, and transactions, with features for tracking stock levels and generating sales reports.(the link is just the demo new features added in newer version)",
-    tags: ["Django", "React", "HTML", "CSS", "PostgreSQL", "Docker", ],
-    link: "https://arasta-frontend-mock-deploying.vercel.app",
-  },
-  {
     title: "YourDoctor",
     description:
       "A telemedicine web application that enables patients to book appointments with doctors, manage schedules, and participate in online consultations. Designed to improve access to healthcare services through a user-friendly web platform.",
@@ -44,6 +37,13 @@ export const PROJECTS = [
       "A real-time messaging application built with Django and Django Channels. Users can create private conversations and exchange messages instantly using WebSockets without refreshing the page.",
     tags: ["Python", "Django", "Django Channels", "WebSockets", "JavaScript"],
     link: "https://github.com/r4himi/Chat-Application",
+  },
+  {
+    title: "Arasta-Cosmetic and hygenic managment system",
+    description:
+      "Developing a full-stack store management system using Django, React, and PostgreSQL. The system is designed to manage products, inventory, sales, and transactions, with features for tracking stock levels and generating sales reports.(the link is just the demo new features added in newer version)",
+    tags: ["Django", "React", "HTML", "CSS", "PostgreSQL", "Docker", ],
+    link: "https://arasta-frontend-mock-deploying.vercel.app",
   },
 ];
 
