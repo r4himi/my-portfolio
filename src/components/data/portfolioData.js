@@ -11,6 +11,13 @@ export const SKILLS = [
 
 export const PROJECTS = [
   {
+    title: "Arasta-Cosmetic and hygenic managment system",
+    description:
+      "Developing a full-stack store management system using Django, React, and PostgreSQL. The system is designed to manage products, inventory, sales, and transactions, with features for tracking stock levels and generating sales reports.",
+    tags: ["Django", "React", "HTML", "CSS", "PostgreSQL", "Docker", ],
+    link: "https://github.com/r4himi/your-doctor-telemedicine-project",
+  },
+  {
     title: "YourDoctor",
     description:
       "A telemedicine web application that enables patients to book appointments with doctors, manage schedules, and participate in online consultations. Designed to improve access to healthcare services through a user-friendly web platform.",
